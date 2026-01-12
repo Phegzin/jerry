@@ -1,0 +1,5 @@
+.import/
+.godot/
+.export/
+export.cfg
+*.tmp
